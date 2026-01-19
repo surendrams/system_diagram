@@ -1,0 +1,11 @@
+[project]
+name = "system-diagram"
+version = "0.1.0"
+description = "Automatically Generate system diagrams based on the input file"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "diagrams>=0.25.1",
+    "pillow>=12.1.0",
+    "pydot>=4.0.1",
+]

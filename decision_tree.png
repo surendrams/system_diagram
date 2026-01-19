@@ -1,0 +1,15 @@
+digraph G {
+Root [shape=box];
+"Left Child" [shape=box];
+"Right Child" [shape=box];
+"Left-Left Grandchild" [shape=ellipse];
+"Left-Right Grandchild" [shape=ellipse];
+"Right-Left Grandchild" [shape=ellipse];
+"Right-Right Grandchild" [shape=ellipse];
+Root -> "Left Child" [label="Feature 1 < 5"];
+Root -> "Right Child" [label="Feature 1 >= 5"];
+"Left Child" -> "Left-Left Grandchild" [label="Feature 2 < 3"];
+"Left Child" -> "Left-Right Grandchild" [label="Feature 2 >= 3"];
+"Right Child" -> "Right-Left Grandchild" [label="Feature 3 < 10"];
+"Right Child" -> "Right-Right Grandchild" [label="Feature 3 >= 10"];
+}
